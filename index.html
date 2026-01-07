@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UniJoob – Emprego Garantido</title>
+  <style>
+    :root {
+      --azul: #1c1f5c;
+      --azul-claro: #6a1b9a;
+      --vermelho: #e53935;
+      --branco: #ffffff;
+      --cinza: #f4f6f8;
+      --texto: #1c1c1c;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: var(--cinza);
+      color: var(--texto);
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(135deg, #1c1f5c, #6a1b9a, #e53935);
+      color: var(--branco);
+      padding: 24px 16px;
+      text-align: center;
+    }
+    header img {
+      max-width: 140px;
+      margin-bottom: 12px;
+    }
+    section {
+      padding: 20px 16px;
+      background: var(--branco);
+      margin-bottom: 10px;
+    }
+    h1, h2, h3 {
+      color: var(--azul);
+    }
+    .imagem {
+      width: 100%;
+      border-radius: 10px;
+      margin: 14px 0;
+    }
+    .destaque {
+      background: var(--azul);
+      color: var(--branco);
+      padding: 16px;
+      border-radius: 12px;
+      margin: 16px 0;
+    }
+    ul {
+      padding-left: 18px;
+    }
+    .botoes {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-top: 16px;
+    }
+    .botao {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 14px;
+      border-radius: 10px;
+      font-size: 16px;
+      text-decoration: none;
+      color: var(--branco);
+      font-weight: bold;
+    }
+    .facebook { background: #1877f2; }
+    .whatsapp-fixo {
+      position: fixed;
+      bottom: 16px;
+      right: 16px;
+      background: #25d366;
+      color: white;
+      padding: 14px 18px;
+      border-radius: 50px;
+      font-weight: bold;
+      text-decoration: none;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.25);
+      z-index: 999;
+    }
+    .grupo {
+      background: linear-gradient(135deg, rgba(28,31,92,0.06), rgba(229,57,53,0.05));
+      border-radius: 18px;
+      padding: 22px 16px;
+      margin-bottom: 18px;
+    }
+    .whatsapp { background: #25d366; }
+    footer {
+      background: var(--azul);
+      color: var(--branco);
+      padding: 20px 16px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <img src="logo_unijoob.png" alt="UniJoob" />
+  <h1>O Teu Emprego Começa Aqui</h1>
+  <p>Formação prática + Emprego garantido</p>
+</header>
+
+<section class="grupo">
+  <h2>Talvez estejas nesta situação…</h2>
+  <p><em>Já terminaste o ensino médio, fizeste cursos, talvez até trabalhes, mas não estás satisfeito com o que ganhas ou estás sem emprego.</em> O problema não é falta de esforço, é falta do link certo.</p>
+</section>
+
+<section class="grupo">
+  <h2>A UniJoob é Diferente</h2>
+  <p>A UniJoob não é apenas um centro de formação. É o link direto para o emprego, com parcerias reais com indústrias chinesas em Angola.</p>
+  <h3>Vantagens da UniJoob</h3>
+  <ul>
+    <li>Emprego e estágio garantido</li>
+    <li>Formação 100% prática</li>
+    <li>Aulas bónus de Inglês e Mandarim</li>
+  </ul>
+  <img src="vantagem_unijoob.jpg" class="imagem" alt="Emprego Garantido" />
+</section>
+
+<section class="grupo">
+  <h2>Cursos Disponíveis</h2>
+  <p>Escolhe a área que combina contigo e começa a tua transformação profissional.</p>
+  <img src="cursos_unijoob.jpg" class="imagem" alt="Cursos UniJoob" />
+  <h3>Duração e Horários</h3>
+  <p>Duração de 6 meses a 1 ano, dependendo do teu desempenho.</p>
+  <ul>
+    <li>Segunda a Sexta: 07:30 · 11:00 · 14:00 · 17:30</li>
+    <li>Sábado: 08:00 às 16:50</li>
+  </ul>
+</section>
+
+<section>
+  <section class="grupo">
+  <h2>Acompanhamento Direto</h2>
+  <p>Inscrevendo-se com minha indicação, <strong>Francisco Gaspar do curso de Eletricidade e Eletromecânica</strong>, terás acompanhamento personalizado, mentoria nos primeiros meses e acesso a materiais exclusivos.</p>
+  <img src="emprego_unijoob.jpg" class="imagem" alt="Emprego apartir da UniJoob" />
+</section>
+
+<section class="grupo">
+  <h2>Como se Inscrever</h2>
+  <ul>
+    <li>Cópia do Bilhete de Identidade</li>
+    <li>Certificado do Ensino Médio</li>
+    <li>Duas fotos tipo passe</li>
+  </ul>
+  <h3>Preço</h3>
+  <ul>
+    <li>Inscrição: 25.000 Kz</li>
+    <li>Mensalidade: 35.000 Kz</li>
+  </ul>
+</section>
+
+<section class="grupo">
+  <h2>Fala Comigo Agora</h2>
+  <p>Clica num dos botões abaixo para falar comigo diretamente:</p>
+  <div class="botoes">
+    <a href="https://www.facebook.com/profile.php?id=61581468847976&locale=pt_PT" class="botao facebook">Facebook</a>
+    <a href="https://wa.me/244939024857" class="botao whatsapp">WhatsApp</a>
+  </div>
+</section>
+
+<footer>
+  <p>938 850 560 · 939 024 857</p>
+  <p>Avenida Comandante Fidel Castro, Benfica, junto ao ISIA</p>
+  <p><strong>UniJoob – Do Mundo para Angola</strong></p>
+</footer>
+
+</body>
+</html>
